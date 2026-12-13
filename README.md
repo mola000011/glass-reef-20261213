@@ -1,6 +1,8 @@
 # The Glass Reef
 
 [![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/mola000011/glass-reef-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/mola000011/glass-reef-20261213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
 Bounty: [Make the best fishing game](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
